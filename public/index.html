@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adidev Energy | Go Green Go Solar — EPC, O&M & Module Cleaning</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <meta name="description" content="Adidev Energy provides solar EPC, rooftop installation, AMC and O&M, and specialized module cleaning across India. Contact our team for a project quote.">
+    <meta name="theme-color" content="#0F172A">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Adidev Energy | Go Green Go Solar">
+    <meta property="og:description" content="Solar EPC, rooftop installation, AMC and O&M, and specialized module cleaning across India.">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* Custom animations & range slider styling */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 28s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+        input[type=range] {
+            -webkit-appearance: none;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 22px;
+            width: 22px;
+            border-radius: 50%;
+            background: #F59E0B;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+            cursor: pointer;
+            margin-top: -8px;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 6px;
+            cursor: pointer;
+            background: #CBD5E1;
+            border-radius: 999px;
+        }
+        input[type=range]::-moz-range-thumb {
+            height: 16px;
+            width: 16px;
+            border-radius: 50%;
+            background: #F59E0B;
+            border: 3px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+            cursor: pointer;
+        }
+        input[type=range]::-moz-range-track {
+            height: 6px;
+            cursor: pointer;
+            background: #CBD5E1;
+            border-radius: 999px;
+        }
+        /* Solar Panel Grid Texture for Before/After Comparison */
+        .solar-cell-grid {
+            background-image: 
+                linear-gradient(to right, rgba(255,255,255,0.22) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.22) 1px, transparent 1px),
+                linear-gradient(135deg, #092b5a 0%, #0d4b94 50%, #082349 100%);
+            background-size: 48px 32px, 48px 32px, 100% 100%;
+        }
+        .dirty-overlay {
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(194, 168, 128, 0.78) 0%, transparent 45%),
+                radial-gradient(circle at 75% 65%, rgba(214, 198, 172, 0.85) 0%, transparent 50%),
+                radial-gradient(circle at 50% 20%, rgba(255, 255, 255, 0.55) 0%, transparent 30%),
+                linear-gradient(180deg, rgba(163, 142, 110, 0.65) 0%, rgba(120, 102, 74, 0.82) 100%);
+        }
+        /* Interactive India Map styling */
+        .india-state {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .india-state:hover {
+            filter: brightness(1.12);
+        }
+        @keyframes pulseRing {
+            0% { transform: scale(0.8); opacity: 0.85; }
+            100% { transform: scale(2.1); opacity: 0; }
+        }
+        .pin-pulse {
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: pulseRing 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased pb-16 md:pb-0">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-solar-dark text-white text-xs py-2 px-4 hidden sm:block">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5 text-emerald-400 font-medium">
+                    <i class="fa-solid fa-certificate"></i> MSME Udyam Reg: UDYAM-MP-30-0028695
+                </span>
+                <span class="text-slate-400">|</span>
+                <span class="text-slate-300">Serving MP, Gujarat, Maharashtra & Rajasthan</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="mailto:solaradidev@gmail.com" class="hover:text-amber-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-amber-400"></i> solaradidev@gmail.com
+                </a>
+                <span class="text-slate-500">|</span>
+                <a href="tel:+917898513485" class="font-semibold text-amber-400 hover:underline">
+                    <i class="fa-solid fa-phone mr-1"></i> +91 78985 13485 / 96300 27532
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Main Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Custom Brand SVG Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <svg class="w-12 h-12 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 120 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Sun Arc & Rays -->
+                        <path d="M62 24C75.5 24 86.5 35 86.5 48.5C86.5 54.5 84.3 60 80.7 64.2" stroke="#F59E0B" stroke-width="5.5" stroke-linecap="round"/>
+                        <path d="M62 8V16M79 13L75 20M93 26L86 30M99 44H91M94 61L87 57M46 13L50 20" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+                        <!-- Stylized Blue 'A' Roof -->
+                        <path d="M36 62L55 24H67L78 46H64L59 35L47 62H36Z" fill="url(#blueGrad)"/>
+                        <!-- Solar Panel Grid -->
+                        <path d="M16 78L46 52H72L48 82L16 78Z" fill="url(#panelGrad)"/>
+                        <path d="M31 65H61M24 72H54M46 52L32 80M59 52L41 81" stroke="#FFFFFF" stroke-width="1.8"/>
+                        <!-- Eco Green Leaf & Curve -->
+                        <path d="M48 84C62 92 82 88 94 74C82 82 65 82 54 76L66 56L74 71" fill="#3A9D23"/>
+                        <path d="M74 74C74 60 84 52 96 52C96 64 87 74 74 74Z" fill="url(#greenGrad)"/>
+                        <defs>
+                            <linearGradient id="blueGrad" x1="36" y1="24" x2="78" y2="62" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#0088CC"/>
+                                <stop offset="1" stop-color="#0B3B75"/>
+                            </linearGradient>
+                            <linearGradient id="panelGrad" x1="16" y1="52" x2="72" y2="82" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#0088CC"/>
+                                <stop offset="1" stop-color="#0B3B75"/>
+                            </linearGradient>
+                            <linearGradient id="greenGrad" x1="74" y1="52" x2="96" y2="74" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#58C43A"/>
+                                <stop offset="1" stop-color="#2E7D1B"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div>
+                        <div class="font-display font-extrabold text-xl sm:text-2xl tracking-tight leading-none">
+                            <span class="text-solar-blue">ADIDEV</span> <span class="text-solar-green">ENERGY</span>
+                        </div>
+                        <div class="text-[10px] sm:text-xs font-bold tracking-[0.22em] text-slate-600 mt-1">
+                            GO GREEN GO SOLAR
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#services" class="hover:text-solar-blue transition">Services</a>
+                    <a href="#cleaning-demo" class="hover:text-solar-blue transition">Chemical Cleaning</a>
+                    <a href="#calculator" class="hover:text-solar-blue transition">Savings Calculator</a>
+                    <a href="#amc-portfolio" class="hover:text-solar-blue transition">AMC Portfolio</a>
+                    <a href="#india-footprint" class="hover:text-solar-blue transition">India Map</a>
+                    <a href="#safety" class="hover:text-solar-blue transition">Safety & EHS</a>
+                </nav>
+
+                <!-- Desktop CTAs -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="tel:+917898513485" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-800 font-semibold text-sm hover:border-solar-blue hover:text-solar-blue transition flex items-center gap-2">
+                        <i class="fa-solid fa-phone-volume text-solar-green"></i> 7898513485
+                    </a>
+                    <a href="#quote" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-sm shadow-md shadow-amber-500/25 transition transform hover:-translate-y-0.5">
+                        Get Free Quote
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#services" class="block py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50">Our 5 Solar Services</a>
+            <a href="#cleaning-demo" class="block py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50">Chemical Cleaning Impact</a>
+            <a href="#calculator" class="block py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50">Solar Savings & AMC Calculator</a>
+            <a href="#amc-portfolio" class="block py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50">Active AMC Portfolio</a>
+            <a href="#india-footprint" class="block py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50">Pan-India Map & Footprint</a>
+            <a href="#safety" class="block py-2.5 px-3 rounded-lg font-semibold text-slate-700 hover:bg-slate-50">Safety, EHS & Credentials</a>
+            <div class="pt-2">
+                <a href="#quote" class="block w-full text-center py-3 rounded-xl bg-amber-500 text-slate-950 font-bold shadow">
+                    Book Free Site Visit / Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-slate-950 via-solar-blue to-slate-900 text-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Decorative Background Glows -->
+        <div class="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 rounded-full bg-amber-500/20 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-24 -mb-24 w-96 h-96 rounded-full bg-emerald-500/20 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-xs sm:text-sm font-medium text-amber-300">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        Trusted by India's Leading Solar IPPs & Homeowners
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.15] tracking-tight">
+                        End-to-End Solar <span class="text-amber-400">EPC, O&M</span> & Specialized <span class="text-emerald-400">Module Cleaning</span>
+                    </h1>
+
+                    <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        From high-efficiency <strong class="text-white">Residential Rooftop Installations</strong> (with PM Surya Ghar Subsidy) to utility-scale <strong class="text-white">I&C, Annual Maintenance (AMC), and Chemical Module Cleaning</strong> — Adidev Energy maximizes every unit of solar power you generate.
+                    </p>
+
+                    <!-- Dual Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#quote" class="px-7 py-4 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-base shadow-xl shadow-amber-500/25 transition flex items-center justify-center gap-2.5">
+                            <span>Get Free Quote / Site Audit</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#calculator" class="px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-base backdrop-blur-sm transition flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-calculator text-amber-400"></i>
+                            <span>Calculate Solar Savings</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Service Pills -->
+                    <div class="pt-3 flex flex-wrap gap-2 text-xs font-medium text-slate-300">
+                        <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10"><i class="fa-solid fa-check text-emerald-400 mr-1.5"></i>Solar AMC Services</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10"><i class="fa-solid fa-check text-emerald-400 mr-1.5"></i>Residential Rooftop</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10"><i class="fa-solid fa-check text-emerald-400 mr-1.5"></i>Solar I&C Work</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10"><i class="fa-solid fa-check text-emerald-400 mr-1.5"></i>Wet/Dry & Chemical Cleaning</span>
+                    </div>
+                </div>
+
+                <!-- Right Hero Interactive Quick Lead / Highlights Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white text-slate-900 rounded-3xl p-6 sm:p-8 shadow-2xl border border-slate-100">
+                        <div class="flex items-center justify-between mb-4">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-solar-green">Quick Quote Request</span>
+                                <h2 class="font-display font-bold text-xl sm:text-2xl text-solar-blue">Request Service Estimate</h2>
+                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-solar-panel"></i>
+                            </div>
+                        </div>
+
+                        <form id="heroQuickForm" class="space-y-3.5">
+                            <div>
+                                <label for="heroServiceSelect" class="block text-xs font-bold text-slate-600 mb-1">Select Required Service *</label>
+                                <select id="heroServiceSelect" name="service" required class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-sm font-semibold text-slate-800 focus:ring-2 focus:ring-solar-blue focus:border-solar-blue outline-none">
+                                    <option value="Solar AMC Services">Solar AMC & O&M Services</option>
+                                    <option value="Residential Rooftop Installation">Residential Rooftop Installation (Subsidy)</option>
+                                    <option value="Solar I&C Work">Commercial / Industrial Solar I&C Work</option>
+                                    <option value="Module Cleaning Services">Solar Module Cleaning Services (MCS)</option>
+                                    <option value="Chemical Module Cleaning">Chemical Module Cleaning (Hard-Water Scaling)</option>
+                                </select>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label for="heroName" class="block text-xs font-bold text-slate-600 mb-1">Your Name *</label>
+                                    <input id="heroName" name="name" type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                                </div>
+                                <div>
+                                    <label for="heroPhone" class="block text-xs font-bold text-slate-600 mb-1">Mobile Number *</label>
+                                    <input id="heroPhone" name="phone" type="tel" required placeholder="10-digit mobile" pattern="[0-9]{10}" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div>
+                                    <label for="heroLocation" class="block text-xs font-bold text-slate-600 mb-1">City / Location *</label>
+                                    <input id="heroLocation" name="location" type="text" required placeholder="e.g. Ahmedabad, Pune" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                                </div>
+                                <div>
+                                    <label for="heroCapacity" class="block text-xs font-bold text-slate-600 mb-1">Approx Capacity</label>
+                                    <input id="heroCapacity" name="capacity" type="text" placeholder="e.g. 5 kW / 2 MWp" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                                </div>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-solar-blue hover:bg-blue-900 text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                                <span>Continue on WhatsApp</span>
+                                <i class="fa-solid fa-paper-plane text-amber-400"></i>
+                            </button>
+                        </form>
+                        <p class="text-[11px] text-slate-500 text-center mt-3">
+                            <i class="fa-solid fa-shield-halved text-solar-green mr-1"></i> Free Consultation • Direct Engineering Team Support
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Trust Stats Cards -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-12 lg:mt-16">
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5">
+                    <div class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400">70+ MWp</div>
+                    <div class="text-sm font-semibold text-white mt-1">Cumulative Experience</div>
+                    <div class="text-xs text-slate-300 mt-0.5">Rooftop & Ground-Mount</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5">
+                    <div class="font-display font-extrabold text-3xl sm:text-4xl text-emerald-400">45.6+ MWp</div>
+                    <div class="text-sm font-semibold text-white mt-1">Active AMC & O&M</div>
+                    <div class="text-xs text-slate-300 mt-0.5">Continuous Performance Care</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5">
+                    <div class="font-display font-extrabold text-3xl sm:text-4xl text-sky-300">100%</div>
+                    <div class="text-sm font-semibold text-white mt-1">EHS Safety Compliance</div>
+                    <div class="text-xs text-slate-300 mt-0.5">PPE & LOTO Certified Teams</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5">
+                    <div class="font-display font-extrabold text-3xl sm:text-4xl text-white">4+ States</div>
+                    <div class="text-sm font-semibold text-white mt-1">Pan-India Footprint</div>
+                    <div class="text-xs text-slate-300 mt-0.5">MP, Gujarat, MH & Rajasthan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Valued Clients Logo Strip (Logos + Names ONLY, No Cleaning MWp Details) -->
+    <section class="bg-white border-b border-slate-200 py-10 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-600 font-bold text-[11px] uppercase tracking-widest mb-2">
+                Our Valued Clients
+            </span>
+            <h2 class="font-display font-bold text-lg sm:text-xl text-slate-800">
+                Trusted by India's Leading Solar & Industrial Brands
+            </h2>
+        </div>
+        <div class="relative flex overflow-x-hidden">
+            <div class="animate-marquee flex items-center gap-6 sm:gap-8 px-4">
+                <!-- 1. Cleantech Solar -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center font-display font-extrabold text-sm shadow-xs">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">CLEANTECH <span class="text-teal-600">SOLAR</span></span>
+                </div>
+
+                <!-- 2. Solarium Green Energy -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-display font-extrabold text-sm shadow-xs">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">SOLARIUM <span class="text-emerald-600">GREEN ENERGY</span></span>
+                </div>
+
+                <!-- 3. Zodiac Energy -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-blue-900 text-amber-400 flex items-center justify-center font-display font-extrabold text-base shadow-xs">
+                        Z
+                    </div>
+                    <span class="font-display font-extrabold text-blue-950 tracking-tight text-sm sm:text-base">ZODIAC <span class="text-sky-600">ENERGY</span></span>
+                </div>
+
+                <!-- 4. Solar Square -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-display font-extrabold text-sm shadow-xs">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+                    <span class="font-display font-extrabold text-slate-900 tracking-tight text-sm sm:text-base">SOLAR <span class="text-amber-600">SQUARE</span></span>
+                </div>
+
+                <!-- 5. Enerparc Energy -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-sky-700 text-white flex items-center justify-center font-display font-extrabold text-base shadow-xs">
+                        E
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">ENERPARC <span class="text-sky-700">ENERGY</span></span>
+                </div>
+
+                <!-- 6. Distributed Energy -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-indigo-700 text-emerald-300 flex items-center justify-center font-display font-extrabold text-xs shadow-xs">
+                        DE
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">DISTRIBUTED <span class="text-indigo-700">ENERGY</span></span>
+                </div>
+
+                <!-- 7. Rayzon Solar -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-orange-600 text-white flex items-center justify-center font-display font-extrabold text-base shadow-xs">
+                        R
+                    </div>
+                    <span class="font-display font-extrabold text-slate-900 tracking-tight text-sm sm:text-base">RAYZON <span class="text-orange-600">SOLAR</span></span>
+                </div>
+
+                <!-- 8. JB Packaging -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-slate-800 text-amber-400 flex items-center justify-center font-display font-extrabold text-xs shadow-xs">
+                        JB
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">JB <span class="text-slate-600">PACKAGING</span></span>
+                </div>
+
+                <!-- Duplicate Set for Seamless Infinite Marquee -->
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center font-display font-extrabold text-sm shadow-xs">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">CLEANTECH <span class="text-teal-600">SOLAR</span></span>
+                </div>
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-display font-extrabold text-sm shadow-xs">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">SOLARIUM <span class="text-emerald-600">GREEN ENERGY</span></span>
+                </div>
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-blue-900 text-amber-400 flex items-center justify-center font-display font-extrabold text-base shadow-xs">
+                        Z
+                    </div>
+                    <span class="font-display font-extrabold text-blue-950 tracking-tight text-sm sm:text-base">ZODIAC <span class="text-sky-600">ENERGY</span></span>
+                </div>
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-display font-extrabold text-sm shadow-xs">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+                    <span class="font-display font-extrabold text-slate-900 tracking-tight text-sm sm:text-base">SOLAR <span class="text-amber-600">SQUARE</span></span>
+                </div>
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-sky-700 text-white flex items-center justify-center font-display font-extrabold text-base shadow-xs">
+                        E
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">ENERPARC <span class="text-sky-700">ENERGY</span></span>
+                </div>
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-indigo-700 text-emerald-300 flex items-center justify-center font-display font-extrabold text-xs shadow-xs">
+                        DE
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">DISTRIBUTED <span class="text-indigo-700">ENERGY</span></span>
+                </div>
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-orange-600 text-white flex items-center justify-center font-display font-extrabold text-base shadow-xs">
+                        R
+                    </div>
+                    <span class="font-display font-extrabold text-slate-900 tracking-tight text-sm sm:text-base">RAYZON <span class="text-orange-600">SOLAR</span></span>
+                </div>
+                <div class="px-5 py-3.5 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-xs flex items-center gap-3 whitespace-nowrap">
+                    <div class="w-9 h-9 rounded-xl bg-slate-800 text-amber-400 flex items-center justify-center font-display font-extrabold text-xs shadow-xs">
+                        JB
+                    </div>
+                    <span class="font-display font-extrabold text-slate-800 tracking-tight text-sm sm:text-base">JB <span class="text-slate-600">PACKAGING</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5 Core Services Section -->
+    <section id="services" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-solar-blue font-bold text-xs uppercase tracking-wider mb-3">
+                Complete Solar Lifecycle Solutions
+            </span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+                Our 5 Specialized Solar Services
+            </h2>
+            <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                Whether you are installing a new home rooftop system or maintaining a multi-megawatt industrial solar plant, our trained engineers deliver peak reliability.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            <!-- Service 1: Solar AMC -->
+            <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:border-solar-blue/40 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-solar-blue group-hover:bg-solar-blue group-hover:text-white transition flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <div class="inline-block text-xs font-bold text-solar-sky uppercase tracking-wider mb-1">Preventive & Corrective</div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Solar AMC & O&M Services</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Comprehensive Annual Maintenance Contracts for rooftop and ground-mount solar plants to guarantee maximum Performance Ratio (PR) and zero unexpected downtime.
+                    </p>
+                    <ul class="space-y-2 text-xs font-medium text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> String & Inverter Health Monitoring</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> ACDB/DCDB, Earthing & Thermography Checks</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Grass Cutting & Daily Generation Reporting</li>
+                    </ul>
+                </div>
+                <button onclick="selectQuoteService('Solar AMC Services')" class="w-full py-3 rounded-xl bg-slate-100 hover:bg-solar-blue text-slate-800 hover:text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                    <span>Request AMC Proposal</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Service 2: Residential Rooftop -->
+            <div class="bg-white rounded-3xl p-7 border-2 border-amber-400/70 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col justify-between group relative">
+                <div class="absolute -top-3.5 right-6 bg-amber-500 text-slate-950 text-[11px] font-extrabold px-3 py-1 rounded-full shadow">
+                    PM SURYA GHAR SUBSIDY
+                </div>
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-amber-50 text-amber-600 group-hover:bg-amber-500 group-hover:text-slate-950 transition flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-house-chimney-window"></i>
+                    </div>
+                    <div class="inline-block text-xs font-bold text-amber-600 uppercase tracking-wider mb-1">Homeowners & Societies</div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Residential Rooftop Installation</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Cut your monthly electricity bill by up to 90%. Complete turnkey rooftop solar installation with DCR Tier-1 panels, net metering, and full government subsidy support.
+                    </p>
+                    <ul class="space-y-2 text-xs font-medium text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Up to ₹78,000 Direct Bank Subsidy</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Cyclone-Safe Hot-Dip Galvanized Structure</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> DISCOM Net-Metering & 25-Yr Panel Warranty</li>
+                    </ul>
+                </div>
+                <button onclick="selectQuoteService('Residential Rooftop Installation')" class="w-full py-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2">
+                    <span>Get Home Solar Quote</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Service 3: Solar I&C Work -->
+            <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:border-solar-blue/40 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-solar-green group-hover:bg-solar-green group-hover:text-white transition flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-industry"></i>
+                    </div>
+                    <div class="inline-block text-xs font-bold text-solar-green uppercase tracking-wider mb-1">Commercial & Industrial</div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Solar I&C Work (Installation & Commissioning)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Precision mechanical & electrical Installation and Commissioning (I&C) for factories, warehouses, and EPC partners with strict timeline adherence.
+                    </p>
+                    <ul class="space-y-2 text-xs font-medium text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> MMS Structure Erection & Module Mounting</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> DC/AC Cabling, Inverter & LT/HT Integration</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Pre-Commissioning Testing & Grid Sync</li>
+                    </ul>
+                </div>
+                <button onclick="selectQuoteService('Solar I&C Work')" class="w-full py-3 rounded-xl bg-slate-100 hover:bg-solar-green text-slate-800 hover:text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                    <span>Hire I&C Execution Team</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Service 4: Module Cleaning Services -->
+            <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:border-solar-sky/40 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-sky-50 text-solar-sky group-hover:bg-solar-sky group-hover:text-white transition flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <div class="inline-block text-xs font-bold text-solar-sky uppercase tracking-wider mb-1">Scheduled Plant Hygiene</div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mb-3">Module Cleaning Services (MCS)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                        Dust accumulation reduces solar output by 15%–25%. Our trained cleaning crews execute scheduled wet and dry cleaning cycles for commercial rooftops & MW-scale sites.
+                    </p>
+                    <ul class="space-y-2 text-xs font-medium text-slate-700 mb-6">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Soft Nylon Brushes & Micro-Fibre Tools</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Zero Micro-Crack Walking Protocols</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Photo-Verified Cycle Completion Logs</li>
+                    </ul>
+                </div>
+                <button onclick="selectQuoteService('Module Cleaning Services')" class="w-full py-3 rounded-xl bg-slate-100 hover:bg-solar-sky text-slate-800 hover:text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                    <span>Book Cleaning Cycle</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- Service 5: Chemical Module Cleaning Services -->
+            <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-sm hover:shadow-xl hover:border-solar-blue/40 transition-all duration-300 flex flex-col justify-between group md:col-span-2 lg:col-span-2">
+                <div class="grid md:grid-cols-12 gap-6 items-center h-full">
+                    <div class="md:col-span-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-14 h-14 rounded-2xl bg-indigo-50 text-solar-blue group-hover:bg-solar-blue group-hover:text-white transition flex items-center justify-center text-2xl shrink-0">
+                                <i class="fa-solid fa-flask-vial"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Deep Descaling Restoration</span>
+                                <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-900">Chemical Module Cleaning Services</h3>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">
+                            Normal water cannot remove stubborn <strong class="text-slate-800">hard-water calcium scaling, cement dust, industrial soot, or bird droppings</strong>. We use specialized pH-neutral, eco-safe solar descaling formulations that restore glass transparency without harming the Anti-Reflective Coating (ARC).
+                        </p>
+                        <div class="grid sm:grid-cols-2 gap-2.5 text-xs font-medium text-slate-700">
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Removes Hard-Water White Scaling</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> 100% Safe for ARC Glass & Silicone Sealant</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Recovers Up to 22% Lost Generation</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-solar-green"></i> Proven on 15+ MWp Ground-Mount Sites</div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-4 bg-slate-50 rounded-2xl p-5 border border-slate-200/80 flex flex-col justify-between h-full">
+                        <div>
+                            <div class="text-xs font-bold text-slate-500 uppercase">Ideal For</div>
+                            <p class="text-xs text-slate-700 font-medium mt-1 leading-relaxed">
+                                Plants using borewell/hard water, cement/chemical zones, and sites facing chronic PR drop.
+                            </p>
+                        </div>
+                        <button onclick="selectQuoteService('Chemical Module Cleaning')" class="mt-5 w-full py-3.5 px-4 rounded-xl bg-solar-blue hover:bg-blue-900 text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow">
+                            <span>Book Chemical Wash</span>
+                            <i class="fa-solid fa-sparkles text-amber-400"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Module Cleaning Comparison -->
+    <section id="cleaning-demo" class="py-16 sm:py-24 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-sky-100 text-solar-blue font-bold text-xs uppercase tracking-wider mb-3">
+                    Module Cleaning
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+                    See the Cleaning Difference
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Drag the handle to compare an illustrative dusty panel with a clean panel. Actual results vary by site and panel condition.
+                </p>
+            </div>
+            <div id="comparisonContainer" role="slider" tabindex="0" aria-label="Before and after solar panel cleaning comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" class="relative mx-auto max-w-4xl aspect-video overflow-hidden rounded-3xl border-4 border-white bg-slate-900 shadow-2xl cursor-col-resize select-none touch-none">
+                <div class="absolute inset-0 solar-cell-grid"></div>
+                <div id="beforeLayer" class="absolute inset-y-0 left-0 w-1/2 overflow-hidden solar-cell-grid">
+                    <div class="dirty-overlay absolute inset-0"></div>
+                </div>
+                <span class="absolute left-4 top-4 rounded-lg bg-slate-950/75 px-3 py-1.5 text-xs font-bold tracking-wide text-white pointer-events-none">BEFORE CLEANING</span>
+                <span class="absolute right-4 top-4 rounded-lg bg-slate-950/75 px-3 py-1.5 text-xs font-bold tracking-wide text-white pointer-events-none">AFTER CLEANING</span>
+                <div id="sliderHandle" aria-hidden="true" class="absolute top-0 bottom-0 left-1/2 w-1 bg-white shadow-lg pointer-events-none">
+                    <div class="absolute left-1/2 top-1/2 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border-4 border-white bg-amber-500 text-white shadow-xl">
+                        <i class="fa-solid fa-arrows-left-right"></i>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-4 text-center text-xs text-slate-500">Use the arrow keys when the comparison is focused.</p>
+        </div>
+    </section>
+
+    <!-- Solar Savings Calculator -->
+    <section id="calculator" class="py-16 sm:py-24 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 font-bold text-xs uppercase tracking-wider mb-3">
+                    Solar Savings Calculator
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+                    Estimate Your Solar Opportunity
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Explore a rough residential bill offset or the potential value of recovering generation losses at a solar plant.
+                </p>
+            </div>
+            <div class="mx-auto max-w-5xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-xl">
+                <div role="tablist" aria-label="Calculator type" class="grid grid-cols-2 gap-3 bg-slate-50 p-4 sm:p-6">
+                    <button id="tabHomeBtn" type="button" role="tab" aria-selected="true" aria-controls="calcHomePanel" onclick="switchCalcTab('home')" class="py-3.5 px-4 rounded-2xl font-display font-bold text-sm sm:text-base bg-white text-solar-blue shadow-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-house"></i> Home Solar
+                    </button>
+                    <button id="tabPlantBtn" type="button" role="tab" aria-selected="false" aria-controls="calcPlantPanel" onclick="switchCalcTab('plant')" class="py-3.5 px-4 rounded-2xl font-display font-bold text-sm sm:text-base text-slate-600 hover:text-slate-900 transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-industry"></i> Plant O&M
+                    </button>
+                </div>
+                <div class="p-6 sm:p-10">
+                    <div id="calcHomePanel" role="tabpanel" aria-labelledby="tabHomeBtn" class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <label for="billSlider" class="block font-display font-bold text-xl text-slate-900">Your average monthly electricity bill</label>
+                            <p class="mt-1 text-sm text-slate-600">Move the slider to see an indicative rooftop system size.</p>
+                            <div class="mt-8 rounded-2xl bg-slate-50 p-5">
+                                <div id="billDisplay" class="font-display font-extrabold text-3xl text-solar-blue">₹6,000</div>
+                                <input id="billSlider" type="range" min="1000" max="50000" step="500" value="6000" class="mt-5 w-full accent-amber-500" aria-describedby="billHint">
+                                <div id="billHint" class="mt-2 flex justify-between text-xs text-slate-500"><span>₹1,000</span><span>₹50,000</span></div>
+                            </div>
+                        </div>
+                        <div class="rounded-2xl bg-gradient-to-br from-solar-blue to-slate-900 p-6 text-white">
+                            <h3 class="font-display font-bold text-lg">Indicative Rooftop Estimate</h3>
+                            <dl class="mt-4 space-y-4">
+                                <div class="flex justify-between gap-4 border-b border-white/15 pb-3"><dt class="text-sm text-slate-300">Suggested system</dt><dd id="resKw" class="font-bold text-amber-300">7 kW</dd></div>
+                                <div class="flex justify-between gap-4 border-b border-white/15 pb-3"><dt class="text-sm text-slate-300">Approx. roof area</dt><dd id="resArea" class="text-right font-bold">~700 sq.ft shadow-free roof</dd></div>
+                                <div class="flex justify-between gap-4 border-b border-white/15 pb-3"><dt class="text-sm text-slate-300">Indicative central subsidy</dt><dd id="resSubsidy" class="font-bold text-emerald-300">₹78,000</dd></div>
+                                <div class="flex justify-between gap-4"><dt class="text-sm text-slate-300">Potential annual bill offset</dt><dd id="resAnnualSave" class="font-bold text-amber-300">₹64,800 / yr</dd></div>
+                            </dl>
+                        </div>
+                    </div>
+                    <div id="calcPlantPanel" role="tabpanel" aria-labelledby="tabPlantBtn" class="hidden grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <label for="plantSlider" class="block font-display font-bold text-xl text-slate-900">Plant capacity</label>
+                            <p class="mt-1 text-sm text-slate-600">Estimate recoverable generation at a selected soiling-loss rate.</p>
+                            <div class="mt-8 rounded-2xl bg-slate-50 p-5">
+                                <div id="plantDisplay" class="font-display font-extrabold text-3xl text-solar-blue">1,000 kWp (1.0 MWp)</div>
+                                <input id="plantSlider" type="range" min="100" max="5000" step="100" value="1000" class="mt-5 w-full accent-amber-500" aria-describedby="plantHint">
+                                <div id="plantHint" class="mt-2 flex justify-between text-xs text-slate-500"><span>100 kWp</span><span>5,000 kWp</span></div>
+                                <div class="mt-6">
+                                    <p class="text-xs font-bold uppercase tracking-wide text-slate-600">Estimated generation loss from soiling</p>
+                                    <div class="mt-2 flex flex-wrap gap-2">
+                                        <button type="button" onclick="setDustRate(0.1, this)" aria-pressed="false" class="dust-btn py-2.5 px-3 rounded-xl border border-slate-300 text-xs font-bold text-slate-700">Low · 10%</button>
+                                        <button type="button" onclick="setDustRate(0.18, this)" aria-pressed="true" class="dust-btn py-2.5 px-3 rounded-xl border-2 border-solar-blue bg-blue-50 text-xs font-bold text-solar-blue">Typical · 18%</button>
+                                        <button type="button" onclick="setDustRate(0.25, this)" aria-pressed="false" class="dust-btn py-2.5 px-3 rounded-xl border border-slate-300 text-xs font-bold text-slate-700">High · 25%</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-solar-blue p-6 text-white">
+                            <h3 class="font-display font-bold text-lg">Indicative Annual Recovery</h3>
+                            <p class="mt-1 text-sm text-slate-300">Based on an estimated 4 units/kWp/day and ₹6 per unit.</p>
+                            <div class="mt-6 rounded-xl bg-white/10 p-4">
+                                <div class="text-xs uppercase tracking-wide text-slate-300">Potential energy recovered</div>
+                                <div id="plantUnits" class="mt-1 font-display font-extrabold text-3xl text-emerald-300">262,800 kWh</div>
+                            </div>
+                            <div class="mt-4 rounded-xl bg-white/10 p-4">
+                                <div class="text-xs uppercase tracking-wide text-slate-300">Indicative value recovered</div>
+                                <div id="plantMoney" class="mt-1 font-display font-extrabold text-3xl text-amber-300">₹15.77 Lakhs</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-8 text-xs leading-relaxed text-slate-500">
+                        Estimates are illustrative only, not a quotation or guaranteed saving. Actual system size, generation, tariff savings and subsidy eligibility depend on site conditions, consumption, local regulations and current government rules. Confirm details with a qualified installer and your DISCOM.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dedicated Active AMC & O&M Portfolio Section (ONLY AMC Clients) -->
+    <section id="amc-portfolio" class="bg-slate-100 py-16 sm:py-24 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-blue-100 text-solar-blue font-bold text-xs uppercase tracking-wider mb-3">
+                        45.6+ MWp Active O&M Portfolio
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+                        Active Solar AMC & O&M Clients
+                    </h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-2xl">
+                        Dedicated Annual Maintenance Contracts (AMC) managed by Adidev Energy's on-site engineers across rooftop and utility-scale ground-mount solar assets.
+                    </p>
+                </div>
+
+                <div class="bg-white px-5 py-3.5 rounded-2xl border border-slate-200 shadow-xs flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-100 text-solar-green flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <div class="text-[11px] font-bold uppercase text-slate-500">Total Active AMC</div>
+                        <div class="font-display font-extrabold text-xl text-solar-blue">45.65 MWp</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- AMC 1: Cleantech Solar -->
+                <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-5">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center font-bold">
+                                    <i class="fa-solid fa-leaf"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-solar-blue font-bold text-[11px]">ROOFTOP & C&I AMC</span>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-solar-green">16.38 MWp</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Cleantech Solar</h3>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-amber-500"></i> Ahmedabad & Vadodara, Gujarat
+                        </p>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-4 pt-3.5 border-t border-slate-100 leading-relaxed">
+                        Preventive & corrective O&M, string monitoring, inverter diagnostics, and scheduled wet/dry cleaning cycles.
+                    </p>
+                </div>
+
+                <!-- AMC 2: Solarium Green Energy -->
+                <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-5">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold">
+                                    <i class="fa-solid fa-sun"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-solar-green font-bold text-[11px]">MULTI-SITE AMC</span>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-solar-green">10.00 MWp</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Solarium Green Energy</h3>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-amber-500"></i> Gujarat Cluster
+                        </p>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-4 pt-3.5 border-t border-slate-100 leading-relaxed">
+                        Comprehensive solar O&M management, periodic thermography, ACDB/DCDB health checks, and PR optimization.
+                    </p>
+                </div>
+
+                <!-- AMC 3: Zodiac Energy -->
+                <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-5">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-10 h-10 rounded-xl bg-blue-900 text-amber-400 flex items-center justify-center font-display font-extrabold">
+                                    Z
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-solar-blue font-bold text-[11px]">SOLAR AMC</span>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-solar-green">7.25 MWp</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Zodiac Energy Limited</h3>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-amber-500"></i> Ahmedabad (7 MWp) & Vadodara (250 kWp)
+                        </p>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-4 pt-3.5 border-t border-slate-100 leading-relaxed">
+                        Dedicated field technicians ensuring high plant availability, earthing pit maintenance, and daily generation reporting.
+                    </p>
+                </div>
+
+                <!-- AMC 4: Solar Square Energy -->
+                <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-5">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-bold">
+                                    <i class="fa-solid fa-solar-panel"></i>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 font-bold text-[11px]">ROOFTOP AMC</span>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-solar-green">6.60 MWp</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Solar Square Energy</h3>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-amber-500"></i> Pune (4.6 MWp) & Mumbai (2 MWp), MH
+                        </p>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-4 pt-3.5 border-t border-slate-100 leading-relaxed">
+                        Multi-site distributed commercial & industrial rooftop maintenance across Maharashtra's industrial corridors.
+                    </p>
+                </div>
+
+                <!-- AMC 5: Enerparc Energy (5 MWp Ground-Mount) -->
+                <div class="bg-white rounded-3xl p-6 border-2 border-emerald-500/40 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-5">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-10 h-10 rounded-xl bg-sky-700 text-white flex items-center justify-center font-display font-extrabold">
+                                    E
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-solar-green font-bold text-[11px]">GROUND-MOUNT AMC</span>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-solar-green">5.00 MWp</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Enerparc Energy</h3>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-amber-500"></i> Utility-Scale Ground-Mount Plant
+                        </p>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-4 pt-3.5 border-t border-slate-100 leading-relaxed">
+                        Full-scope Ground-Mount O&M, preventive electrical maintenance, vegetation/grass cutting & module cleaning.
+                    </p>
+                </div>
+
+                <!-- AMC 6: Distributed Energy -->
+                <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-5">
+                            <div class="flex items-center gap-2.5">
+                                <div class="w-10 h-10 rounded-xl bg-indigo-700 text-emerald-300 flex items-center justify-center font-display font-extrabold text-xs">
+                                    DE
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-700 font-bold text-[11px]">DISTRIBUTED AMC</span>
+                            </div>
+                            <span class="font-display font-extrabold text-2xl text-solar-green">415 kWp</span>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900">Distributed Energy</h3>
+                        <p class="text-xs font-semibold text-slate-500 mt-1 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-amber-500"></i> Nashik, Maharashtra
+                        </p>
+                    </div>
+                    <p class="text-xs text-slate-600 mt-4 pt-3.5 border-t border-slate-100 leading-relaxed">
+                        Periodic electrical & mechanical preventive maintenance ensuring uninterrupted rooftop generation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Pan-India O&M Footprint Map Section -->
+    <section id="india-footprint" class="py-16 sm:py-24 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-solar-blue/30 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amber-500/20 text-amber-300 font-bold text-xs uppercase tracking-wider mb-3">
+                    Pan-India Presence & Mobilization
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl">
+                    Our Overall Solar Portfolio Across India
+                </h2>
+                <p class="text-slate-300 mt-2 text-sm sm:text-base">
+                    Click on any highlighted state or hub pin on the India map to explore Adidev Energy's active AMC portfolio, regional hubs, and field team capabilities.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+                <!-- Left: Interactive Stylized SVG India Map -->
+                <div class="lg:col-span-6 bg-slate-800/70 border border-slate-700 rounded-3xl p-5 sm:p-8 flex flex-col items-center justify-center relative">
+                    <svg viewBox="0 0 460 510" class="w-full max-w-md h-auto drop-shadow-2xl" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Base India Outline Silhouette (North, East, South) -->
+                        <path d="M168 22 L195 16 L218 35 L208 62 L235 85 L278 128 L335 142 L365 128 L412 122 L430 148 L402 182 L385 215 L365 202 L345 182 L318 195 L302 235 L275 268 L245 315 L218 375 L195 438 L175 485 L155 462 L138 405 L125 352 L112 315 L108 265 L85 252 L62 232 L78 205 L65 182 L92 142 L128 95 L145 55 Z"
+                              fill="#1E293B" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+
+                        <!-- Highlighted State 1: RAJASTHAN (North-West) -->
+                        <path id="state-rj" onclick="selectState('rj')"
+                              d="M92 142 L138 112 L175 135 L168 175 L138 195 L102 188 L78 168 Z"
+                              class="india-state" fill="#0284C7" stroke="#38BDF8" stroke-width="1.8" opacity="0.85"/>
+
+                        <!-- Highlighted State 2: MADHYA PRADESH (Central Hub) -->
+                        <path id="state-mp" onclick="selectState('mp')"
+                              d="M138 195 L175 175 L235 178 L258 205 L228 232 L155 232 L135 212 Z"
+                              class="india-state" fill="#D97706" stroke="#FBBF24" stroke-width="1.8" opacity="0.9"/>
+
+                        <!-- Highlighted State 3: GUJARAT (Major AMC Cluster) -->
+                        <path id="state-gj" onclick="selectState('gj')"
+                              d="M65 188 L102 188 L135 212 L132 248 L108 258 L82 248 L56 228 L74 208 Z"
+                              class="india-state" fill="#16A34A" stroke="#4ADE80" stroke-width="2" opacity="0.95"/>
+
+                        <!-- Highlighted State 4: MAHARASHTRA (Western Hub) -->
+                        <path id="state-mh" onclick="selectState('mh')"
+                              d="M112 258 L155 232 L228 232 L238 268 L185 292 L132 312 L114 285 Z"
+                              class="india-state" fill="#2563EB" stroke="#60A5FA" stroke-width="1.8" opacity="0.9"/>
+
+                        <!-- Pin 1: Rajasthan (15+ MWp Ground-Mount Experience) -->
+                        <g onclick="selectState('rj')" class="cursor-pointer">
+                            <circle cx="126" cy="154" r="10" fill="#38BDF8" class="pin-pulse"/>
+                            <circle cx="126" cy="154" r="5.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.5"/>
+                            <text x="126" y="138" text-anchor="middle" fill="#E0F2FE" font-size="10" font-weight="700">Rajasthan</text>
+                        </g>
+
+                        <!-- Pin 2: Mandsaur, MP (Corporate Head Office) -->
+                        <g onclick="selectState('mp')" class="cursor-pointer">
+                            <circle cx="165" cy="204" r="11" fill="#FBBF24" class="pin-pulse"/>
+                            <circle cx="165" cy="204" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2.5"/>
+                            <text x="195" y="196" text-anchor="start" fill="#FDE68A" font-size="10" font-weight="800">Mandsaur (HQ)</text>
+                        </g>
+
+                        <!-- Pin 3: Ahmedabad & Vadodara, Gujarat -->
+                        <g onclick="selectState('gj')" class="cursor-pointer">
+                            <circle cx="104" cy="222" r="12" fill="#4ADE80" class="pin-pulse"/>
+                            <circle cx="104" cy="222" r="6.5" fill="#22C55E" stroke="#FFFFFF" stroke-width="2.5"/>
+                            <text x="52" y="272" text-anchor="start" fill="#BBF7D0" font-size="10.5" font-weight="800">Gujarat (33.6+ MWp)</text>
+                        </g>
+
+                        <!-- Pin 4: Pune, Mumbai & Nashik, Maharashtra -->
+                        <g onclick="selectState('mh')" class="cursor-pointer">
+                            <circle cx="145" cy="276" r="11" fill="#60A5FA" class="pin-pulse"/>
+                            <circle cx="145" cy="276" r="6" fill="#3B82F6" stroke="#FFFFFF" stroke-width="2.5"/>
+                            <text x="158" y="280" text-anchor="start" fill="#DBEAFE" font-size="10.5" font-weight="800">Maharashtra (7+ MWp)</text>
+                        </g>
+                    </svg>
+
+                    <!-- State Quick Selector Pills -->
+                    <div class="flex flex-wrap justify-center gap-2 mt-4">
+                        <button onclick="selectState('gj')" id="btn-state-gj" class="state-pill px-3.5 py-1.5 rounded-xl bg-emerald-600 text-white font-bold text-xs shadow">Gujarat</button>
+                        <button onclick="selectState('mh')" id="btn-state-mh" class="state-pill px-3.5 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 font-bold text-xs">Maharashtra</button>
+                        <button onclick="selectState('mp')" id="btn-state-mp" class="state-pill px-3.5 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 font-bold text-xs">Madhya Pradesh (HQ)</button>
+                        <button onclick="selectState('rj')" id="btn-state-rj" class="state-pill px-3.5 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 font-bold text-xs">Rajasthan</button>
+                    </div>
+                </div>
+
+                <!-- Right: Dynamic State Portfolio Card + Overall Breakdown -->
+                <div class="lg:col-span-6 space-y-6">
+                    <!-- Dynamic State Detail Box -->
+                    <div id="stateDetailCard" class="bg-gradient-to-br from-slate-800 to-slate-900 border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-xl">
+                        <div class="flex items-center justify-between border-b border-slate-700 pb-4 mb-5">
+                            <div>
+                                <span id="stBadge" class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-bold text-xs uppercase tracking-wider">Largest AMC Cluster</span>
+                                <h3 id="stTitle" class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-2">Gujarat Operations</h3>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-xs text-slate-400">Active Portfolio</div>
+                                <div id="stCapacity" class="font-display font-extrabold text-2xl sm:text-3xl text-amber-400">33.63+ MWp</div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div>
+                                <div class="text-xs font-bold uppercase text-slate-400">Key Cities & Hubs</div>
+                                <p id="stCities" class="text-sm sm:text-base font-semibold text-white mt-1">Ahmedabad, Vadodara, Sanand & Gandhinagar</p>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold uppercase text-slate-400">Active AMC & Field Highlights</div>
+                                <p id="stDesc" class="text-sm text-slate-300 mt-1 leading-relaxed">
+                                    Managing 16.38 MWp for Cleantech Solar, 10 MWp for Solarium Green Energy, and 7.25 MWp for Zodiac Energy with dedicated resident engineers, inverter specialists, and scheduled cleaning teams.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Overall Pan-India Capability Summary -->
+                    <div class="grid grid-cols-3 gap-4">
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-emerald-400">45.6+ MWp</div>
+                            <div class="text-[11px] text-slate-300 mt-1">Active AMC Contracts</div>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-amber-400">25+ MWp</div>
+                            <div class="text-[11px] text-slate-300 mt-1">Cleaning & EPC Track Record</div>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-4 text-center">
+                            <div class="font-display font-extrabold text-xl sm:text-2xl text-sky-400">48 Hrs</div>
+                            <div class="text-[11px] text-slate-300 mt-1">Rapid Team Mobilization</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety, EHS & Official Corporate Credentials -->
+    <section id="safety" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-stretch">
+            <!-- Left: Safety & EHS -->
+            <div class="lg:col-span-7 bg-white rounded-3xl p-7 sm:p-10 border border-slate-200 shadow-sm flex flex-col justify-between">
+                <div>
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-100 text-solar-green font-bold text-xs uppercase tracking-wider mb-3">
+                        Zero-Incident Safety Culture
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 mb-4">
+                        Strict Environment, Health & Safety (EHS) Standards
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                        At Adidev Energy, safety is non-negotiable. Every field engineer, technician, and cleaning operator undergoes mandatory safety induction before stepping onto any residential rooftop or industrial plant.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-helmet-safety text-amber-500"></i> Full PPE & Fall Arrestors
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Safety helmets, full-body harnesses, lifelines, insulated gloves, and anti-skid safety shoes.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-lock text-solar-blue"></i> LOTO & Electrical Isolation
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Strict Lockout-Tagout procedures and DC/AC isolation protocols during inverter & panel work.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-users-gear text-solar-green"></i> Trained Skilled Manpower
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Dedicated Site Engineers, Technicians, and Helpers for seamless multi-state mobilization.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
+                            <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-clipboard-check text-solar-sky"></i> Transparent Reporting
+                            </div>
+                            <p class="text-xs text-slate-600 mt-1">Daily work logs, before/after geo-tagged photos, and monthly plant health audits.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Official Company Credentials Card -->
+            <div class="lg:col-span-5 bg-gradient-to-br from-solar-blue to-slate-900 text-white rounded-3xl p-7 sm:p-10 shadow-xl flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between border-b border-white/15 pb-5 mb-6">
+                        <div>
+                            <div class="text-xs font-bold uppercase tracking-widest text-amber-400">Verified Enterprise</div>
+                            <h3 class="font-display font-extrabold text-2xl mt-1">Adidev Energy</h3>
+                            <p class="text-xs text-slate-300">Established November 2023</p>
+                        </div>
+                        <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-emerald-400 text-2xl">
+                            <i class="fa-solid fa-building-shield"></i>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 text-sm">
+                        <div>
+                            <div class="text-xs text-slate-400 uppercase font-semibold">Registered Head Office</div>
+                            <div class="font-medium text-white mt-0.5">Krishna Complex, Station Road, Mandsaur – 458001, Madhya Pradesh</div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 pt-2">
+                            <div class="bg-white/10 rounded-xl p-3.5">
+                                <div class="text-[11px] text-slate-300">GSTIN</div>
+                                <div class="font-mono font-bold text-xs sm:text-sm text-amber-300 mt-0.5">23ACDFA7168A1ZU</div>
+                            </div>
+                            <div class="bg-white/10 rounded-xl p-3.5">
+                                <div class="text-[11px] text-slate-300">PAN Number</div>
+                                <div class="font-mono font-bold text-xs sm:text-sm text-emerald-300 mt-0.5">ACDFA7168A</div>
+                            </div>
+                        </div>
+                        <div class="bg-white/10 rounded-xl p-3.5">
+                            <div class="text-[11px] text-slate-300">MSME Udyam Registration No.</div>
+                            <div class="font-mono font-bold text-xs sm:text-sm text-white mt-0.5">UDYAM-MP-30-0028695</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-6 mt-6 border-t border-white/15">
+                    <a href="#quote" class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        <span>Request FY 26-27 Company Profile</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Contact & Quote Section -->
+    <section id="quote" class="bg-white border-t border-slate-200 py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-amber-100 text-amber-800 font-bold text-xs uppercase tracking-wider">
+                        Start Your Solar Journey
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900">
+                        Get a Customized Proposal Today
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Need an AMC quote for your solar plant, chemical cleaning for hard-water scaling, or a subsidized rooftop installation for your home? Fill out the form or call our engineering desk directly.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <a href="tel:+917898513485" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-solar-blue transition">
+                            <div class="w-12 h-12 rounded-xl bg-solar-blue text-white flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold text-slate-500">Direct Sales & O&M Desk</div>
+                                <div class="font-display font-bold text-lg text-slate-900">+91 78985 13485 / 96300 27532</div>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/917898513485?text=Hello%20Adidev%20Energy,%20I%20would%20like%20a%20quote%20for%20Solar%20Services." target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 hover:border-solar-green transition">
+                            <div class="w-12 h-12 rounded-xl bg-solar-green text-white flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold text-emerald-700">Instant WhatsApp Chat</div>
+                                <div class="font-display font-bold text-lg text-slate-900">+91 78985 13485</div>
+                            </div>
+                        </a>
+
+                        <a href="mailto:solaradidev@gmail.com" class="flex items-center gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200 hover:border-solar-blue transition">
+                            <div class="w-12 h-12 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold text-slate-500">Email RFQs & Tenders</div>
+                                <div class="font-display font-bold text-base sm:text-lg text-slate-900">solaradidev@gmail.com</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Detailed Lead Form -->
+                <div class="lg:col-span-7 bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200">
+                    <form id="mainQuoteForm" class="space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="quoteName" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Full Name / Company Name *</label>
+                                <input id="quoteName" name="name" type="text" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                            </div>
+                            <div>
+                                <label for="quotePhone" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Mobile / WhatsApp Number *</label>
+                                <input id="quotePhone" name="phone" type="tel" required placeholder="+91 XXXXX XXXXX" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="mainServiceSelect" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Service Required *</label>
+                                <select id="mainServiceSelect" name="service" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm font-semibold text-slate-800 focus:ring-2 focus:ring-solar-blue outline-none">
+                                    <option value="Solar AMC Services">Solar AMC Services</option>
+                                    <option value="Residential Rooftop Installation">Solar Residential Rooftop Installation</option>
+                                    <option value="Solar I&C Work">Solar I&C Work</option>
+                                    <option value="Module Cleaning Services">Module Cleaning Services (MCS)</option>
+                                    <option value="Chemical Module Cleaning">Chemical Module Cleaning Services</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="quoteCapacity" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Plant Capacity (kWp / MWp) *</label>
+                                <input id="quoteCapacity" name="capacity" type="text" required placeholder="e.g. 5 kW Home or 1.5 MWp Plant" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="quoteLocation" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Site City & State *</label>
+                                <input id="quoteLocation" name="location" type="text" required placeholder="e.g. Mandsaur, MP / Vadodara, GJ" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                            </div>
+                            <div>
+                                <label for="quoteEmail" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Email Address (Optional)</label>
+                                <input id="quoteEmail" name="email" type="email" placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="quoteMessage" class="block text-xs font-bold text-slate-700 uppercase mb-1.5">Project Details / Message</label>
+                            <textarea id="quoteMessage" name="message" rows="3" placeholder="Tell us about your roof type, current generation issues, or cleaning frequency..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:ring-2 focus:ring-solar-blue outline-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-2xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold text-base shadow-lg shadow-amber-500/20 transition flex items-center justify-center gap-2">
+                            <span>Submit Inquiry & Get Free Quote</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
+                <div class="md:col-span-2 space-y-3">
+                    <div class="font-display font-extrabold text-2xl text-white">
+                        <span class="text-sky-400">ADIDEV</span> <span class="text-emerald-400">ENERGY</span>
+                    </div>
+                    <p class="text-xs font-bold tracking-widest text-amber-400">GO GREEN GO SOLAR</p>
+                    <p class="text-sm text-slate-400 max-w-md leading-relaxed">
+                        Customer-oriented solar engineering and O&M partner delivering reliable Residential Rooftop, Industrial I&C, AMC, and Chemical Module Cleaning services across India.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Our Services</h4>
+                    <ul class="space-y-2 text-xs">
+                        <li><a href="#services" class="hover:text-white transition">Solar AMC & O&M Services</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Residential Rooftop Solar</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Commercial & Industrial I&C</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Module Cleaning Services</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Chemical Module Cleaning</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Head Office</h4>
+                    <p class="text-xs leading-relaxed">
+                        Krishna Complex, Station Road,<br>
+                        Mandsaur – 458001, Madhya Pradesh<br>
+                        <span class="text-white font-semibold mt-2 inline-block">Ph: +91 78985 13485 / 96300 27532</span><br>
+                        <span>Email: solaradidev@gmail.com</span>
+                    </p>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs gap-3">
+                <p>© 2026 Adidev Energy. All Rights Reserved. | GSTIN: 23ACDFA7168A1ZU</p>
+                <p class="text-slate-500">www.adidevenergy.com • Go Green Go Solar</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Desktop WhatsApp Button -->
+    <a href="https://wa.me/917898513485?text=Hello%20Adidev%20Energy,%20I%20need%20information%20about%20your%20Solar%20Services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="hidden md:flex fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl items-center justify-center text-3xl transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Sticky Mobile Bottom Action Bar -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200 grid grid-cols-2 shadow-[0_-4px_15px_rgba(0,0,0,0.08)]">
+        <a href="tel:+917898513485" class="py-3.5 flex items-center justify-center gap-2 font-bold text-sm text-solar-blue border-r border-slate-200 active:bg-slate-100">
+            <i class="fa-solid fa-phone text-amber-500"></i> Call Now
+        </a>
+        <a href="https://wa.me/917898513485?text=Hello%20Adidev%20Energy,%20I%20want%20a%20Solar%20Quote." target="_blank" rel="noopener noreferrer" class="py-3.5 flex items-center justify-center gap-2 font-bold text-sm bg-emerald-600 text-white active:bg-emerald-700">
+            <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Quote
+        </a>
+    </div>
+
+    <!-- Custom Toast Confirmation Modal (No browser alert) -->
+    <div id="toastModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-7 text-center shadow-2xl transform transition-all">
+            <div class="w-16 h-16 rounded-full bg-emerald-100 text-solar-green flex items-center justify-center text-3xl mx-auto mb-4">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-slate-900">Your Message Is Ready</h3>
+            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                WhatsApp will open with your inquiry details. Review the message and tap <strong>Send</strong> to share it with Adidev Energy. If WhatsApp isn't available, email us at <a class="font-semibold text-solar-blue underline" href="mailto:solaradidev@gmail.com">solaradidev@gmail.com</a>.
+            </p>
+            <div class="mt-6 flex flex-col gap-2.5">
+                <a href="https://wa.me/917898513485?text=Hi%20Adidev%20Energy,%20I%20just%20submitted%20an%20inquiry%20on%20your%20website." target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-emerald-600 text-white font-bold text-sm flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp"></i> Connect Faster on WhatsApp
+                </a>
+                <button onclick="closeToast()" class="w-full py-2.5 rounded-xl bg-slate-100 text-slate-700 font-semibold text-sm hover:bg-slate-200">
+                    Close Window
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 1. Mobile Navigation Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // 2. Service Card Button -> Pre-select Service & Smooth Scroll to Quote Form
+        function selectQuoteService(serviceName) {
+            const mainSelect = document.getElementById('mainServiceSelect');
+            if (mainSelect) {
+                mainSelect.value = serviceName;
+            }
+            document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // 3. Before vs After Interactive Comparison Slider (Mouse + Touch)
+        const container = document.getElementById('comparisonContainer');
+        const beforeLayer = document.getElementById('beforeLayer');
+        const sliderHandle = document.getElementById('sliderHandle');
+        let isDragging = false;
+
+        function updateSliderPosition(clientX) {
+            const rect = container.getBoundingClientRect();
+            let offsetX = clientX - rect.left;
+            if (offsetX < 0) offsetX = 0;
+            if (offsetX > rect.width) offsetX = rect.width;
+            const percent = (offsetX / rect.width) * 100;
+            beforeLayer.style.width = percent + '%';
+            sliderHandle.style.left = percent + '%';
+            container.setAttribute('aria-valuenow', Math.round(percent));
+        }
+
+        container.addEventListener('mousedown', (e) => { isDragging = true; updateSliderPosition(e.clientX); });
+        window.addEventListener('mouseup', () => { isDragging = false; });
+        window.addEventListener('mousemove', (e) => { if (isDragging) updateSliderPosition(e.clientX); });
+
+        container.addEventListener('touchstart', (e) => { isDragging = true; updateSliderPosition(e.touches[0].clientX); }, { passive: true });
+        window.addEventListener('touchend', () => { isDragging = false; });
+        window.addEventListener('touchmove', (e) => { if (isDragging) updateSliderPosition(e.touches[0].clientX); }, { passive: true });
+        container.addEventListener('keydown', (e) => {
+            const current = Number(container.getAttribute('aria-valuenow')) || 50;
+            let next = current;
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') next = current - 5;
+            else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') next = current + 5;
+            else if (e.key === 'Home') next = 0;
+            else if (e.key === 'End') next = 100;
+            else return;
+            e.preventDefault();
+            const percent = Math.max(0, Math.min(100, next));
+            beforeLayer.style.width = percent + '%';
+            sliderHandle.style.left = percent + '%';
+            container.setAttribute('aria-valuenow', percent);
+        });
+
+        // 4. Interactive Solar Calculator Logic
+        function switchCalcTab(mode) {
+            const homeBtn = document.getElementById('tabHomeBtn');
+            const plantBtn = document.getElementById('tabPlantBtn');
+            const homePanel = document.getElementById('calcHomePanel');
+            const plantPanel = document.getElementById('calcPlantPanel');
+
+            if (mode === 'home') {
+                homeBtn.setAttribute('aria-selected', 'true');
+                plantBtn.setAttribute('aria-selected', 'false');
+                homeBtn.className = "py-3.5 px-4 rounded-2xl font-display font-bold text-sm sm:text-base bg-white text-solar-blue shadow-sm transition flex items-center justify-center gap-2";
+                plantBtn.className = "py-3.5 px-4 rounded-2xl font-display font-bold text-sm sm:text-base text-slate-600 hover:text-slate-900 transition flex items-center justify-center gap-2";
+                homePanel.classList.remove('hidden');
+                plantPanel.classList.add('hidden');
+            } else {
+                plantBtn.setAttribute('aria-selected', 'true');
+                homeBtn.setAttribute('aria-selected', 'false');
+                plantBtn.className = "py-3.5 px-4 rounded-2xl font-display font-bold text-sm sm:text-base bg-white text-solar-blue shadow-sm transition flex items-center justify-center gap-2";
+                homeBtn.className = "py-3.5 px-4 rounded-2xl font-display font-bold text-sm sm:text-base text-slate-600 hover:text-slate-900 transition flex items-center justify-center gap-2";
+                plantPanel.classList.remove('hidden');
+                homePanel.classList.add('hidden');
+            }
+        }
+
+        // Residential Calculator Updates
+        const billSlider = document.getElementById('billSlider');
+        function updateResidentialCalc() {
+            const bill = parseInt(billSlider.value, 10);
+            document.getElementById('billDisplay').textContent = '₹' + bill.toLocaleString('en-IN');
+
+            // Approx 1 kW offsets ~₹900/month bill
+            const kw = Math.max(1, Math.round(bill / 900));
+            let subsidy = 0;
+            if (kw === 1) subsidy = 30000;
+            else if (kw === 2) subsidy = 60000;
+            else if (kw >= 3) subsidy = 78000;
+
+            const annualSave = Math.round(bill * 12 * 0.9);
+            document.getElementById('resKw').textContent = kw + ' kW';
+            document.getElementById('resArea').textContent = '~' + (kw * 100) + ' sq.ft shadow-free roof';
+            document.getElementById('resSubsidy').textContent = '₹' + subsidy.toLocaleString('en-IN');
+            document.getElementById('resAnnualSave').textContent = '₹' + annualSave.toLocaleString('en-IN') + ' / yr';
+        }
+        billSlider.addEventListener('input', updateResidentialCalc);
+        updateResidentialCalc();
+
+        // Plant O&M / Cleaning Loss Estimator Updates
+        const plantSlider = document.getElementById('plantSlider');
+        let currentDustRate = 0.18;
+
+        function setDustRate(rate, btnEl) {
+            currentDustRate = rate;
+            document.querySelectorAll('.dust-btn').forEach(b => {
+                b.className = "dust-btn py-2.5 px-3 rounded-xl border border-slate-300 text-xs font-bold text-slate-700";
+                b.setAttribute('aria-pressed', 'false');
+            });
+            btnEl.className = "dust-btn py-2.5 px-3 rounded-xl border-2 border-solar-blue bg-blue-50 text-xs font-bold text-solar-blue";
+            btnEl.setAttribute('aria-pressed', 'true');
+            updatePlantCalc();
+        }
+
+        function updatePlantCalc() {
+            const kwp = parseInt(plantSlider.value, 10);
+            const mwText = kwp >= 1000 ? ` (${(kwp / 1000).toFixed(1)} MWp)` : '';
+            document.getElementById('plantDisplay').textContent = kwp.toLocaleString('en-IN') + ' kWp' + mwText;
+
+            // Standard 4 units/kWp/day * 365 days = 1460 units/kWp/year
+            const annualUnits = kwp * 1460;
+            const recoveredUnits = Math.round(annualUnits * currentDustRate);
+            const savedRupees = recoveredUnits * 6; // Avg ₹6/kWh commercial tariff
+
+            document.getElementById('plantUnits').textContent = recoveredUnits.toLocaleString('en-IN') + ' kWh';
+            if (savedRupees >= 100000) {
+                document.getElementById('plantMoney').textContent = '₹' + (savedRupees / 100000).toFixed(2) + ' Lakhs';
+            } else {
+                document.getElementById('plantMoney').textContent = '₹' + savedRupees.toLocaleString('en-IN');
+            }
+        }
+        plantSlider.addEventListener('input', updatePlantCalc);
+        updatePlantCalc();
+
+        // 5. Interactive India Footprint Map Data & Selection
+        const indiaPortfolioData = {
+            gj: {
+                badge: "Largest AMC Cluster",
+                badgeClass: "px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 font-bold text-xs uppercase tracking-wider",
+                title: "Gujarat Operations",
+                capacity: "33.63+ MWp",
+                cities: "Ahmedabad, Vadodara, Sanand & Gandhinagar",
+                desc: "Managing 16.38 MWp for Cleantech Solar, 10 MWp for Solarium Green Energy, and 7.25 MWp for Zodiac Energy with dedicated resident engineers, inverter specialists, and scheduled cleaning teams."
+            },
+            mh: {
+                badge: "Western Rooftop & Distributed Hub",
+                badgeClass: "px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 font-bold text-xs uppercase tracking-wider",
+                title: "Maharashtra Operations",
+                capacity: "7.01+ MWp",
+                cities: "Pune, Mumbai & Nashik",
+                desc: "Executing multi-site commercial & industrial rooftop AMC for Solar Square Energy (4.6 MWp Pune & 2 MWp Mumbai) and Distributed Energy (415 kWp Nashik) with strict EHS compliance."
+            },
+            mp: {
+                badge: "Corporate Head Office & Central Hub",
+                badgeClass: "px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 font-bold text-xs uppercase tracking-wider",
+                title: "Madhya Pradesh (HQ)",
+                capacity: "Central Command",
+                cities: "Mandsaur (Head Office), Indore, Ujjain & Ratlam",
+                desc: "Registered Head Office at Krishna Complex, Station Road, Mandsaur. Central hub for Residential PM Surya Ghar Rooftop Installations, Commercial I&C projects, and Pan-India team mobilization."
+            },
+            rj: {
+                badge: "Utility-Scale Ground-Mount Experience",
+                badgeClass: "px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 font-bold text-xs uppercase tracking-wider",
+                title: "Rajasthan Operations",
+                capacity: "15+ MWp Executed",
+                cities: "Jodhpur, Bikaner & Border Industrial Zones",
+                desc: "Proven capability in utility-scale ground-mount solar plant maintenance, vegetation management, and specialized hard-water chemical module descaling in high-dust desert environments."
+            }
+        };
+
+        function selectState(stateKey) {
+            const data = indiaPortfolioData[stateKey];
+            if (!data) return;
+
+            const badgeEl = document.getElementById('stBadge');
+            badgeEl.className = data.badgeClass;
+            badgeEl.textContent = data.badge;
+            document.getElementById('stTitle').textContent = data.title;
+            document.getElementById('stCapacity').textContent = data.capacity;
+            document.getElementById('stCities').textContent = data.cities;
+            document.getElementById('stDesc').textContent = data.desc;
+
+            // Update pill active state
+            document.querySelectorAll('.state-pill').forEach(btn => {
+                btn.className = "state-pill px-3.5 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 font-bold text-xs transition";
+            });
+            const activeBtn = document.getElementById('btn-state-' + stateKey);
+            if (activeBtn) {
+                activeBtn.className = "state-pill px-3.5 py-1.5 rounded-xl bg-amber-500 text-slate-950 font-bold text-xs shadow transition";
+            }
+        }
+
+        // 6. Prepare inquiry details in WhatsApp (static site; no form backend).
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const values = new FormData(e.target);
+            const message = [
+                'Hello Adidev Energy, I would like a solar service quote.',
+                '',
+                'Name: ' + values.get('name'),
+                'Phone: ' + values.get('phone'),
+                'Service: ' + values.get('service'),
+                'Location: ' + values.get('location'),
+                values.get('capacity') ? 'Capacity: ' + values.get('capacity') : '',
+                values.get('email') ? 'Email: ' + values.get('email') : '',
+                values.get('message') ? 'Project details: ' + values.get('message') : ''
+            ].filter(Boolean).join('\n');
+            const whatsappUrl = 'https://wa.me/917898513485?text=' + encodeURIComponent(message);
+            const whatsappWindow = window.open(whatsappUrl, '_blank');
+            if (whatsappWindow) {
+                whatsappWindow.opener = null;
+            } else {
+                window.location.assign(whatsappUrl);
+            }
+            document.getElementById('toastModal').classList.remove('hidden');
+        }
+        document.getElementById('heroQuickForm').addEventListener('submit', handleFormSubmit);
+        document.getElementById('mainQuoteForm').addEventListener('submit', handleFormSubmit);
+
+        function closeToast() {
+            document.getElementById('toastModal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
